@@ -1,0 +1,1 @@
+feat: hook TradingView.widget and set safe defaults (theme, interval)

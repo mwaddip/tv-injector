@@ -1,0 +1,1 @@
+chore: initial stub userscript with logging only

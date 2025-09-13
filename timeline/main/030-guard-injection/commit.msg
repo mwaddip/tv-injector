@@ -1,0 +1,1 @@
+fix: guard against double-injection; safer wrapper

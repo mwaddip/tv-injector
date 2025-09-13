@@ -1,0 +1,16 @@
+Changelog (PoC)
+
+- 000 stub
+  Minimal userscript scaffold with logging to confirm load & TV presence.
+
+- 010 hook-config
+  Wrap TradingView.widget; set safe defaults (theme=dark, interval=60).
+
+- 020 onChartReady-studies
+  Add RSI + EMAs (21/55/89/200) via activeChart().createStudy() on chart ready.
+
+- 030 guard-injection
+  Prevent duplicate injection by marking each widget instance.
+
+- 040 cleanups
+  Trim logs/comments; keep PoC scope small and predictable.
