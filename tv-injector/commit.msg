@@ -1,1 +1,1 @@
-feat: hook TradingView.widget and set safe defaults (theme, interval)
+feat: add RSI and EMAs on chart ready (PoC)
