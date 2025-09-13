@@ -1,1 +1,1 @@
-feat: add RSI and EMAs on chart ready (PoC)
+fix: guard against double-injection; safer wrapper
