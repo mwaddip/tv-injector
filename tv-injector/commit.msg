@@ -1,1 +1,1 @@
-fix: guard against double-injection; safer wrapper
+chore: tiny cleanups and comments
