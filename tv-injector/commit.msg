@@ -1,1 +1,1 @@
-chore: initial stub userscript with logging only
+feat: hook TradingView.widget and set safe defaults (theme, interval)
